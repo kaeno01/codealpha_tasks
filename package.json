@@ -1,9 +1,0 @@
-{
-  "name": "gather-social",
-  "version": "1.0.0",
-  "private": true,
-  "description": "A small social network built with Express and vanilla HTML, CSS, and JavaScript.",
-  "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "dependencies": { "express": "^4.21.2" }
-}
